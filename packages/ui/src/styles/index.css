@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Defaults hover styles on all devices */
+@custom-variant hover (&:hover);
+
+/* Dark mode styles */
+@custom-variant dark (&:is(.dark *));
+
+@source "../components";
+
+@layer app {
+  @import "./themes/teal-orange.css";
+  @import "./variables.css";
+
+  *,
+  :after,
+  :before,
+  ::backdrop {
+    box-sizing: revert;
+  }
+
+  img {
+    max-width: revert;
+    display: inline;
+  }
+
+  input {
+    background-color: field;
+  }
+
+  .custom,
+  .custom *,
+  [data-slot="dialog-content"] * {
+    all: revert-layer !important;
+
+    *,
+    :after,
+    :before,
+    ::backdrop {
+      box-sizing: border-box;
+    }
+
+    img {
+      display: block;
+    }
+  }
+
+  @layer base {
+    * {
+      @apply border-border outline-ring/50;
+    }
+
+    body {
+      @apply bg-background text-foreground;
+    }
+
+    *,
+    :after,
+    :before,
+    ::backdrop {
+      box-sizing: revert;
+    }
+
+    img {
+      max-width: revert;
+    }
+
+    button:not(:disabled),
+    [role="button"]:not(:disabled) {
+      cursor: pointer;
+    }
+  }
+}

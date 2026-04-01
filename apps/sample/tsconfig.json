@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "paths": {
+      "@/lib/*": ["../../packages/ui/src/lib/*"],
+      "@/components/ui/*": ["../../packages/ui/src/components/ui/*"],
+      "@/hooks/*": ["../../packages/ui/src/hooks/*"],
+      "@/*": ["./src/*"],
+      "@gjc-kintone-task-manager/ui/*": ["../../packages/ui/src/*"],
+      "@gjc-kintone-task-manager/sdk/*": ["../../packages/sdk/src/*"]
+    }
+  },
+  "include": ["src", "node_modules/@kintone/dts-gen/kintone.d.ts"],
+  "exclude": ["src/**/__tests__"]
+}

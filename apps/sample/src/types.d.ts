@@ -1,0 +1,1 @@
+type Kintone = typeof kintone;

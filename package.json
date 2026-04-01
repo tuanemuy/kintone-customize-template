@@ -1,0 +1,25 @@
+{
+  "name": "gjc-kintone-task-manager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @gjc-kintone-task-manager/estimate dev",
+    "dev:order-sheet": "pnpm --filter @gjc-kintone-task-manager/order-sheet dev",
+    "build": "pnpm -r build",
+    "watch": "pnpm --filter @gjc-kintone-task-manager/estimate watch",
+    "watch:order-sheet": "pnpm --filter @gjc-kintone-task-manager/order-sheet watch",
+    "lint": "biome lint",
+    "lint:fix": "biome check --write",
+    "format": "biome format --write",
+    "format:check": "biome format",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "kintone": "pnpm --filter @gjc-kintone-task-manager/kintone kintone",
+    "generate:type": "node --env-file=.env packages/kintone/scripts/generate-types.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.14",
+    "@typescript/native-preview": "7.0.0-dev.20260209.1",
+    "typescript": "~5.9.3"
+  }
+}

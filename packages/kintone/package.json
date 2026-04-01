@@ -1,0 +1,14 @@
+{
+  "name": "@gjc-kintone-task-manager/kintone",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "kintone": "kintone-migrator",
+    "generate:type": "node --env-file=.env scripts/generate-types.mjs"
+  },
+  "devDependencies": {
+    "@kintone/dts-gen": "^9.0.2",
+    "kintone-migrator": "^0.24.9",
+    "yaml": "^2.8.0"
+  }
+}

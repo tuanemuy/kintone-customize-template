@@ -1,0 +1,22 @@
+{
+  "name": "@gjc-kintone-task-manager/sdk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "typecheck": "tsgo"
+  },
+  "dependencies": {
+    "neverthrow": "^8.2.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@kintone/dts-gen": "^9.0.2",
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3"
+  }
+}
